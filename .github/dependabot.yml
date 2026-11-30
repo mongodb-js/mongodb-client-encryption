@@ -14,16 +14,17 @@ updates:
     schedule:
       interval: "monthly"
     ignore:
-      # chai is esmodule only.
-      - dependency-name: "chai"
-        versions: [">=5.0.0"]
-      # sinon-chai 4.x+ supports chai 5.x+.
-      - dependency-name: "sinon-chai"
-        versions: [">=4.0.0"]
       # we ignore TS as a part of quarterly dependency updates.
       - dependency-name: "typescript"
-      # node-gyp now depends on python 3.10, we install 3.6 in our dockerfile
+      # ESLint 10 only reads eslint.config.* files, and this repo uses .eslintrc.json (NODE-7824, NODE-7820).
+      - dependency-name: "eslint"
+        versions: [">=10.0.0"]
+      # node-gyp 13+ drops Node 20 (NODE-7709).
       - dependency-name: "node-gyp"
+        versions: [">=13.0.0"]
+      # tar 8+ requires Node 22 (NODE-7709).
+      - dependency-name: "tar"
+        versions: [">=8.0.0"]
       - dependency-name: "prebuild"
     versioning-strategy: increase
       
