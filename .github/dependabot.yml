@@ -19,12 +19,6 @@ updates:
       # ESLint 10 only reads eslint.config.* files, and this repo uses .eslintrc.json (NODE-7824, NODE-7820).
       - dependency-name: "eslint"
         versions: [">=10.0.0"]
-      # node-gyp 13+ drops Node 20 (NODE-7709).
-      - dependency-name: "node-gyp"
-        versions: [">=13.0.0"]
-      # tar 8+ requires Node 22 (NODE-7709).
-      - dependency-name: "tar"
-        versions: [">=8.0.0"]
       - dependency-name: "prebuild"
     versioning-strategy: increase
       
