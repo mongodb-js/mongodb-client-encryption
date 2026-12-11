@@ -39,7 +39,7 @@ jobs:
     runs-on: macos-26-intel
     strategy:
       matrix:
-        node: [22.24.0, 24.x]
+        node: [22.24.0, 24.x, latest]
       fail-fast: false
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
