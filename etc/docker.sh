@@ -7,8 +7,8 @@
 # amd64 or arm64v8 for alpine
 LINUX_ARCH=amd64
 
-# 20.19.0+, default 20.19.0
-NODE_VERSION=20.19.0
+# 22.24.0+, default 22.24.0
+NODE_VERSION=22.24.0
 
 SCRIPT_DIR=$(dirname ${BASH_SOURCE:-$0})
 PROJECT_DIR=$SCRIPT_DIR/..

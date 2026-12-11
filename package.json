@@ -71,7 +71,7 @@
     "typescript-cached-transpile": "^0.0.6"
   },
   "engines": {
-    "node": ">=20.19.0"
+    "node": ">=22.24.0"
   },
   "binary": {
     "napi_versions": [
