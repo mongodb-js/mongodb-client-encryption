@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [8.0.0-alpha](https://github.com/mongodb-js/mongodb-client-encryption/compare/v7.2.2...v8.0.0-alpha) (2026-12-16)
+
+
+### ⚠ BREAKING CHANGES
+
+* **NODE-7709:** require Node.js 22.24.0 or later ([#166](https://github.com/mongodb-js/mongodb-client-encryption/issues/166))
+
+### Features
+
+* **NODE-7709:** require Node.js 22.24.0 or later ([#166](https://github.com/mongodb-js/mongodb-client-encryption/issues/166)) ([4e1fd7f](https://github.com/mongodb-js/mongodb-client-encryption/commit/4e1fd7fa84bbb05e6ff18aece3d95655ab98d3b8))
+
 ## [7.2.2](https://github.com/mongodb-js/mongodb-client-encryption/compare/v7.2.1...v7.2.2) (2026-11-02)
 
 
