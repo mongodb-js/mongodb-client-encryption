@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [8.0.0](https://github.com/mongodb-js/mongodb-client-encryption/compare/v8.0.0-alpha...v8.0.0) (2026-12-21)
+
+
+### Miscellaneous Chores
+
+* prepare for 8.0 release ([#173](https://github.com/mongodb-js/mongodb-client-encryption/issues/173)) ([eb799ee](https://github.com/mongodb-js/mongodb-client-encryption/commit/eb799eee867a3dfde21b0712b860d037d8ad2f1c))
+
 ## [8.0.0-alpha](https://github.com/mongodb-js/mongodb-client-encryption/compare/v7.2.2...v8.0.0-alpha) (2026-12-16)
 
 
